@@ -11,10 +11,10 @@ I started the course with a solid foundation in data work, and the modules took 
 
 **Strongest projects**
 
-**Classification (Module 2)**: Taught me to look beyond accuracy and gave me the evaluation mindset I used in every later project.
-**Decision Trees and Ensembles (Module 4)**: Combined grid search, cross-validation, and ensemble voting, and showed clearly how ensembles reduce variance.
-**Dimensionality Reduction (Module 5)**: Showed me when to use PCA as a fast preprocessing step and t-SNE for visualizing structure.
-**Final Project, NLP with Neural Networks (Module 8)**: My strongest and most complete project, covering text preprocessing, building and visualizing a Keras network, monitoring training, and evaluating results in one end-to-end solution.
+- **Classification (Module 2):** Taught me to look beyond accuracy and gave me the evaluation mindset I used in every later project.
+- **Decision Trees and Ensembles (Module 4):** Combined grid search, cross-validation, and ensemble voting, and showed clearly how ensembles reduce variance.
+- **Dimensionality Reduction (Module 5):** Showed me when to use PCA as a fast preprocessing step and t-SNE for visualizing structure.
+- **Final Project, NLP with Neural Networks (Module 8):** My strongest and most complete project, covering text preprocessing, building and visualizing a Keras network, monitoring training, and evaluating results in one end-to-end solution.
 
 **Skills I developed**
 
