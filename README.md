@@ -7,7 +7,14 @@ Pravallika Uppala<br>
 
 **What I learned across all modules**
 
-Across the eight modules, I learned how to move from classical machine learning to deep learning in a structured way, and how to evaluate each model honestly. In the classification module, I learned that accuracy alone is misleading on skewed data: a naive "not 5" classifier on MNIST reached about 90% accuracy while detecting nothing. The confusion matrix, precision, recall, F1, Precision/Recall curves, and ROC curves showed me how the decision threshold shifts the trade-off between false positives and false negatives. In the SVM module, I learned the role of feature scaling and hyperparameters such as the kernel, C, and gamma. In the Decision Trees module, I learned how ensembles like Random Forests outperform a single tree by reducing variance and handling noise. In the dimensionality reduction module, I compared PCA, a fast linear method that maximizes global variance and works well as a preprocessing step, with t-SNE, a slower non-linear method that preserves local structure and produces clearer clusters for visualization. In the neural networks module, I built and visualized a Keras Sequential model and monitored training with TensorBoard. In the NLP module, I learned that tokenization, lowercasing, stopword removal, and Bag-of-Words vectorization turn unstructured text into numerical input, which I used to build a spam vs. ham SMS classifier.
+I started the course with a solid foundation in data work, and the modules took me from classical machine learning to deep learning. I learned that accuracy alone can be misleading on imbalanced data, and that metrics like precision, recall, F1, and ROC curves show how the decision threshold shifts the trade-off between different kinds of errors. I learned how SVMs depend on feature scaling and hyperparameters such as the kernel, C, and gamma, and how ensembles like Random Forests outperform single decision trees by reducing variance. I compared linear and non-linear dimensionality reduction (PCA and t-SNE), then built and monitored neural networks in Keras and applied text preprocessing and vectorization for NLP. Over time, I moved from simply getting code to run toward understanding why a model behaves the way it does and choosing an approach that fits the problem.
+
+**Strongest projects**
+
+**Classification (Module 2)**: Taught me to look beyond accuracy and gave me the evaluation mindset I used in every later project.
+**Decision Trees and Ensembles (Module 4)**: Combined grid search, cross-validation, and ensemble voting, and showed clearly how ensembles reduce variance.
+**Dimensionality Reduction (Module 5)**: Showed me when to use PCA as a fast preprocessing step and t-SNE for visualizing structure.
+**Final Project, NLP with Neural Networks (Module 8)**: My strongest and most complete project, covering text preprocessing, building and visualizing a Keras network, monitoring training, and evaluating results in one end-to-end solution.
 
 **Skills I developed**
 
